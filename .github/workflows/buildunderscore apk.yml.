@@ -1,5 +1,6 @@
 name: Gerar APK Android - Lucro na Tela
 
+
 on:
   push:
     branches: [ main, master ]
