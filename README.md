@@ -2,6 +2,7 @@
 
 Projeto completo e organizado para gerar o arquivo `.apk` nativo do aplicativo **Lucro na Tela** (cálculo de lucro líquido, R$/km, taxa de 23% do app, combustível, manutenção diária, barra flutuante verde/vermelha e ativação offline de 6 caracteres).
 
+
 ## Estrutura do Projeto
 - `main.py` — Inicialização do app e controle de ativação.
 - `src/interface.py` — Telas de ativação, configurações e barra flutuante (`BarraFlutuanteOverlay`).
